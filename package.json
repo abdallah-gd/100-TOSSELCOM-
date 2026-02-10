@@ -1,0 +1,27 @@
+{
+  "name": "100-tosselcom-",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u00001\u00000\u00000\u0000-\u0000T\u0000O\u0000S\u0000S\u0000E\u0000L\u0000C\u0000O\u0000M\u0000-\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+  "start": "node index.js",
+  "dev": "nodemon index.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abdallah-gd/100-TOSSELCOM-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/abdallah-gd/100-TOSSELCOM-/issues"
+  },
+  "homepage": "https://github.com/abdallah-gd/100-TOSSELCOM-#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
